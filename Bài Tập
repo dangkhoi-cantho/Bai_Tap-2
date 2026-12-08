@@ -1,0 +1,12 @@
+s = input("Nhap day nhi phan: ").strip()
+ket_qua = 0
+hop_le = True
+for ky_tu in s:
+    if ky_tu in ('0', '1'):
+        ket_qua = ket_qua * 2 + int(ky_tu)
+    else:
+        print(f"Loi: Ky tu '{ky_tu}' khong phai la so nhi phan!")
+        hop_le = False
+        break
+if hop_le:
+    print(ket_qua)
